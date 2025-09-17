@@ -1,0 +1,9 @@
+[project]
+name = "netmiko-rapidfire"
+version = "0.1.0"
+description = "Workspace root for Netmiko Rapidfire. See apps/netmiko_rapidfire for the CLI tool."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv.workspace]
+members = ["apps/netmiko_rapidfire"]
